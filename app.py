@@ -7,13 +7,13 @@ app.layout = dbc.Container(
     [
         dbc.Row(
             dbc.Col(
-                html.H1("Welcome to the Dash Bootstrap App"),
+                html.H1("Welcome to the Dash"),
                 width={"size": 6, "offset": 3},
             )
         ),
         dbc.Row(
             dbc.Col(
-                html.P("This is a simple Dash app using Bootstrap components."),
+                html.P("This is a simple Dash app."),
                 width={"size": 6, "offset": 3},
             )
         ),
